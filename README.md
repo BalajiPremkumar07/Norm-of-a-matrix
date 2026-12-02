@@ -53,7 +53,7 @@ print("{:.2f}".format(ans))
 ```
 
 
-```
+
 ## Output:
 ### 1-Norm of a Matrix
 <img width="1237" height="835" alt="image" src="https://github.com/user-attachments/assets/24937f3e-0f14-40bb-ab73-503b00af91fd" />
